@@ -1,0 +1,10 @@
+metric,value,unit,provenance
+transient_frequency,5.205,GHz,report table 3
+pss_frequency,5.21224,GHz,report section 6
+period,192.1375,ps,report table 3
+differential_peak,517.7,mV,report table 3
+power,3.81,mW,report table 3
+tuning_span,171,MHz,report table 6
+peak_kvco,487.97,MHz/V,report section 7
+core_Q,10.42,,report table 8
+phase_noise_1MHz,-176.5,dBc/Hz,idealized approximate report table 4

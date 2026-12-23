@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the original academic project when using these materials."
+title: "Design, Simulation, and Characterization of a 5 GHz Cross-Coupled NMOS LC Voltage-Controlled Oscillator in UMC 180 nm CMOS"
+authors:
+  - given-names: "Varunkumar"
+    family-names: "U H"
+type: dataset
